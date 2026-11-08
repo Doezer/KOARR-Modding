@@ -1,0 +1,7 @@
+{
+  "tool_name": "PowerShell",
+  "tool_input_preview": "{\"command\":\"$t=\\\"C:\\\\Users\\\\Vincent\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-Vincent-Repos-Perso-KOARR-Modding--claude-worktrees-inventory-plus-ui-437cd3\\\\2e532113-3b73-4046-819d-6b1b1c0058e9\\\\scratchp...",
+  "error": "Exit code 1\nERROR: test_release_package (test_quest_hider.QuestHiderTests.test_release_package)\r\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Vincent\\\\Repos\\\\Perso\\\\KOARR-Modding\\\\.claude\\\\work\r\ntrees\\\\inventory-plus-ui-437cd3\\\\quest-hider\\\\build\\\\quest_hider_native.dll'\r\nRan 5 tests in 0.610s",
+  "timestamp": "2026-11-02T14:53:33.255Z",
+  "retry_count": 1
+}

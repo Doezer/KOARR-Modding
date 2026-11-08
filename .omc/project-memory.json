@@ -1,0 +1,201 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1796065496001,
+  "projectRoot": "C:\\Users\\Vincent\\Repos\\Perso\\KOARR-Modding\\.claude\\worktrees\\inventory-plus-ui-437cd3",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": {
+      "defaultBranch": "main",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "all-quest-markers": {
+      "path": "all-quest-markers",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1796065495855,
+      "keyFiles": [
+        "CHANGELOG.md",
+        "README.md",
+        "VERSION"
+      ]
+    },
+    "common": {
+      "path": "common",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1796065495855,
+      "keyFiles": [
+        "README.md"
+      ]
+    },
+    "inventory-plus": {
+      "path": "inventory-plus",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1796065495856,
+      "keyFiles": [
+        "README.md"
+      ]
+    },
+    "quest-hider": {
+      "path": "quest-hider",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1796065495856,
+      "keyFiles": [
+        "README.md"
+      ]
+    },
+    "all-quest-markers\\dist": {
+      "path": "all-quest-markers\\dist",
+      "purpose": "Distribution/build output",
+      "fileCount": 2,
+      "lastAccessed": 1796065495857,
+      "keyFiles": [
+        "AllQuestMarkers-1.0.1.zip",
+        "AllQuestMarkers-1.0.1.zip.sha256"
+      ]
+    },
+    "all-quest-markers\\docs": {
+      "path": "all-quest-markers\\docs",
+      "purpose": "Documentation",
+      "fileCount": 3,
+      "lastAccessed": 1796065495858,
+      "keyFiles": [
+        "development.md",
+        "native-patches.md",
+        "nexus-description.txt"
+      ]
+    },
+    "all-quest-markers\\tests": {
+      "path": "all-quest-markers\\tests",
+      "purpose": "Test files",
+      "fileCount": 1,
+      "lastAccessed": 1796065495858,
+      "keyFiles": [
+        "test_package.py"
+      ]
+    },
+    "common\\src": {
+      "path": "common\\src",
+      "purpose": "Source code",
+      "fileCount": 1,
+      "lastAccessed": 1796065495860,
+      "keyFiles": [
+        "vm_bridge.h"
+      ]
+    },
+    "inventory-plus\\build": {
+      "path": "inventory-plus\\build",
+      "purpose": "Build output",
+      "fileCount": 3,
+      "lastAccessed": 1796065495860,
+      "keyFiles": [
+        "inventory_plus_native.dll",
+        "inventory_plus_stats_probe_native.dll",
+        "native.lib"
+      ]
+    },
+    "inventory-plus\\dist": {
+      "path": "inventory-plus\\dist",
+      "purpose": "Distribution/build output",
+      "fileCount": 52,
+      "lastAccessed": 1796065495861,
+      "keyFiles": [
+        "InventoryPlus-0.2.1-preview.zip",
+        "InventoryPlus-0.2.1-preview.zip.sha256",
+        "InventoryPlus-0.3.1-preview.zip"
+      ]
+    },
+    "inventory-plus\\docs": {
+      "path": "inventory-plus\\docs",
+      "purpose": "Documentation",
+      "fileCount": 0,
+      "lastAccessed": 1796065495862,
+      "keyFiles": []
+    },
+    "inventory-plus\\src": {
+      "path": "inventory-plus\\src",
+      "purpose": "Source code",
+      "fileCount": 0,
+      "lastAccessed": 1796065495862,
+      "keyFiles": []
+    },
+    "inventory-plus\\tests": {
+      "path": "inventory-plus\\tests",
+      "purpose": "Test files",
+      "fileCount": 15,
+      "lastAccessed": 1796065495863,
+      "keyFiles": [
+        "inventory_click_guard.lua",
+        "inventory_navigation.lua",
+        "inventory_plus_input.c"
+      ]
+    },
+    "quest-hider\\dist": {
+      "path": "quest-hider\\dist",
+      "purpose": "Distribution/build output",
+      "fileCount": 2,
+      "lastAccessed": 1796065495864,
+      "keyFiles": [
+        "QuestHider-1.0.0.zip",
+        "QuestHider-1.0.0.zip.sha256"
+      ]
+    },
+    "quest-hider\\docs": {
+      "path": "quest-hider\\docs",
+      "purpose": "Documentation",
+      "fileCount": 3,
+      "lastAccessed": 1796065495865,
+      "keyFiles": [
+        "quest-hider-development.md",
+        "quest-hider-nexus-description.txt",
+        "quest-hider-nexus-metadata.json"
+      ]
+    },
+    "quest-hider\\src": {
+      "path": "quest-hider\\src",
+      "purpose": "Source code",
+      "fileCount": 0,
+      "lastAccessed": 1796065495866,
+      "keyFiles": []
+    },
+    "quest-hider\\tests": {
+      "path": "quest-hider\\tests",
+      "purpose": "Test files",
+      "fileCount": 6,
+      "lastAccessed": 1796065495866,
+      "keyFiles": [
+        "quest_hider_hook.py",
+        "quest_hider_journal.lua",
+        "quest_hider_startup.lua"
+      ]
+    }
+  },
+  "hotPaths": [],
+  "userDirectives": []
+}
