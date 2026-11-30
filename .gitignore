@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 build/
+
+# oh-my-claudecode local tool state
+.omc/
