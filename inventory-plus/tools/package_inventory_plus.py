@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Package the independent Inventory Plus search and name-sort preview."""
+"""Package the independent Inventory Plus release."""
 import argparse
 import hashlib
 from pathlib import Path
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = '0.7.4-preview'
+VERSION = '1.0.0'
 PAYLOAD = {
     'mods/inventory_plus_native.dll': 'build/inventory_plus_native.dll',
     'mods/inventory_plus.json': 'mods/inventory_plus.json',

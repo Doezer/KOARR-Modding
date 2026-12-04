@@ -1,4 +1,4 @@
--- Inventory Plus 0.7.4 (native bridge token stays 0.6.0): native category-scoped search, name sorting and provisional damage/armor sorting.
+-- Inventory Plus 1.0.0 (native bridge token stays 0.6.0): native category-scoped search, name sorting and damage/armor/requirement/value sorting.
 local function bootstrap()
 local G=_G
 local previous=rawget(G,'InventoryPlus')
@@ -10,7 +10,7 @@ if type(N)~='table' or type(N.self_test)~='function' or type(N.poll)~='function'
 end
 local M=rawget(G,'InventoryPlusModel')
 if type(M)~='table' then log('Row model unavailable; no inventory hooks installed.');return false end
-local S={enabled=true,version='0.7.4-preview',hooks={},waits={},query='',editing=false,closing=false,ready=false,order='native',matched=0,total=0}
+local S={enabled=true,version='1.0.0',hooks={},waits={},query='',editing=false,closing=false,ready=false,order='native',matched=0,total=0}
 G.InventoryPlus=S
 -- Release a guard once every key is up, or after `limit` checks regardless: the helper's idle() can
 -- stay false (stuck key, controller mapping, remote session) and a guard must never hold input forever.
@@ -537,7 +537,7 @@ function S.attach()
   if not S.window_hidden and available() and I.m_list_wrapper and W.is_visible(I.m_list_wrapper)then update_hint()end
   return returns(result)
  end end)
- if not S.announced then S.announced=true;log('Search preview ready. Ctrl+F: find; Ctrl+S: name sort; Esc: clear search.')end
+ if not S.announced then S.announced=true;log('Inventory Plus '..S.version..' ready. Ctrl+F: find; Ctrl+S: sort; Esc: clear search.')end
 end
 function S.detach()
  S.enabled=false
