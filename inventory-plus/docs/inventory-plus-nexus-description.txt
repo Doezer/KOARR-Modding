@@ -1,0 +1,74 @@
+[b]Inventory Plus[/b]
+
+Find any item in seconds. Sort your gear by what matters.
+
+Inventory Plus adds search, sorting and direct category tabs to the inventory, while keeping the game's own item list, item cards, comparisons and actions. Nothing is merged, moved or changed: it only changes what you see and in which order.
+
+[b]Features[/b]
+[list]
+[*][b]Category tabs:[/b] Primary, Secondary, Armor, Accessories, Consumables, Items and Junk replace the old category menu. Click them or press [b]Ctrl+1[/b] to [b]Ctrl+7[/b]. Inventory reopens on the last category you viewed.[/*]
+[*][b]Search:[/b] press [b]Ctrl+F[/b] or click [b]Find[/b], type part of a name and confirm. Works with custom item names; collapsed groups are searched too.[/*]
+[*][b]Sorting:[/b] press [b]Ctrl+S[/b] or click [b]Sort[/b] to cycle native order, Name A-Z, Name Z-A, Damage (weapons), Armor (armor), Req (highest attribute or level requirement) and Value (sell price). Stat sorts go high to low.[/*]
+[*]Sorting happens inside each native group (Longswords, Chakrams...), so your list keeps its structure.[/*]
+[*]Primary and Secondary keep the game's own weapon slots: browsing never equips anything, and Equip goes to the slot you are viewing.[/*]
+[/list]
+
+[b]Requirements[/b]
+
+Windows PC, GOG Kingdoms of Amalur: Re-Reckoning with Fatesworn, and [url=https://www.nexusmods.com/kingdomsofamalurrereckoning/mods/9]Mod Framework v1.4 by DevCortez[/url]. Install the framework separately using its author's instructions.
+
+This version supports the tested GOG executable only. Steam, Epic and other builds are not supported; the native helper disables itself on an unsupported build.
+
+No other mod is required.
+
+[b]Installation[/b]
+[list=1]
+[*]Close the game.[/*]
+[*]Extract the complete ZIP into the game folder containing koa.exe, merging the mods folder.[/*]
+[*]Start the game and open the inventory.[/*]
+[/list]
+
+When upgrading, replace every file from the ZIP, including the DLL. No console command is needed.
+
+[b]Controls[/b]
+[list]
+[*][b]Tabs or Ctrl+1-7:[/b] switch category.[/*]
+[*][b]Ctrl+F / Find:[/b] search by name. Cancel keeps your previous search.[/*]
+[*][b]Ctrl+S / Sort:[/b] change the sort order. The active order is shown on the button and in the footer.[/*]
+[*][b]Escape / Back:[/b] clear the search first, then leave the inventory as usual.[/*]
+[*][b]Ctrl+D:[/b] writes the selected item's stats to the framework log, for bug reports.[/*]
+[/list]
+
+Mouse and keyboard are needed for the new tabs and search. Normal controller browsing keeps working, but switching tabs and searching with a controller only is not supported yet.
+
+[b]Good to know[/b]
+[list]
+[*][b]Destroy all junk is blocked while a search is active[/b], because it would also destroy junk hidden by your search. Clear the search to use it.[/*]
+[*]The search text resets when you reopen the inventory. The sort order is kept for the session.[/*]
+[*]A stat sort that does not apply to a category (Damage in Consumables, for example) falls back to Name A-Z.[/*]
+[*]Value orders by the game's item cost, which sets the merchant price. The inventory does not display it.[/*]
+[/list]
+
+[b]Compatibility[/b]
+
+Damage and Armor sorts read the game's own stats, the same values used in combat. On unmodded items the Damage sort matches the number shown at the top of the item card.
+
+[b]With ItemScaling or Transmog, the Damage sort can differ from the card.[/b] These mods change an item's damage in the engine, while the card keeps some of its original values. Examples from testing: a Longbow showing 39 on its card sorts as 49 with ItemScaling, and a transmogrified crafted Chakrams showing 93 sorts as 159. The order stays consistent, but do not expect the sort to follow the card exactly on those items. This is expected behavior, not a bug.
+
+Tested together with ItemScaling, Transmog, HoverCards and InventoryLimits. Compatibility with every other inventory UI mod is not claimed.
+
+[b]Status[/b]
+
+This is a preview. Tabs, search, sorting, scrolling and the Sort/Find buttons have been confirmed in-game on the supported GOG build. Every item action, language, resolution and mod combination has not been tested. If something goes wrong, include the [InventoryPlus] lines from your framework log when reporting it.
+
+[b]Uninstall[/b]
+
+Close the game. Remove mods/inventory_plus.json, mods/inventory_plus_native.dll and mods/InventoryPlus/, then restart. No preferences or save data are stored.
+
+[b]Remove both the JSON and the DLL.[/b] The framework loads native DLLs even when their JSON file is absent.
+
+[b]Credits and source[/b]
+
+Mod Framework by DevCortez.
+
+[url=https://github.com/Doezer/KOARR-Modding]Source code and other mods in this collection[/url]. Original mod code is MIT licensed; no game scripts, executable or framework binary are bundled. The listing banner uses an in-game screenshot of the mod.

@@ -834,3 +834,27 @@ wrapper is resized is the next idea to try, once scrolling is confirmed working 
 The list's scroll helper (`menu_tools.create_scrollable_helper`; HoverCards clamps the same object) caches its viewport height in `height`, and the scroll range is the content height minus it. The wrapper is shrunk by 96 units for the tab rows, so the cached number now shrinks too, is shrunk again if the game resets it, and is restored when the controls close. The content window is never resized (that stopped the wheel in 0.6.9 to 0.7.1). The log prints `scroll helper ...` at entry and the first six wheel moves with position and range; if the helper is not found it says so. Unconfirmed in-game.
 
 Damage order: the sort uses the engine's per-type values. With ItemScaling installed, an item it raised can show a lower number on the card (Voracity: card 39, engine 47 = Fire 23+19 plus Petrification 5), because the card is built from the item's authored affix list and ItemScaling's patch only raises existing rows. Without ItemScaling the engine and card values are expected to agree (not tested).
+
+## 0.7.4 in-game test (4 December)
+
+Every step of the test session passed. The log has no `input not idle` or `click reached another
+control` line, so the 0.7.2 media-key fix holds; all seven tabs, the Sort/Find buttons, search and
+wheel scrolling (`scroll -40 -> position ... of 2275 (viewport 340)`) worked.
+
+Cards versus sort keys:
+
+| Item | Card | Sort key | Note |
+| --- | --- | --- | --- |
+| Chakrams of Craft | 48 | 48 | 16 + 16 Ice + 16 Freezing |
+| Staff of Craft | 44 | 44 | |
+| Savage Sceptre | 37 | 37 | |
+| Longbow of Starvation | 39 | 49 | ItemScaling; scaled-only Petrification 10 not on the card |
+| Sceptre of Voracity | 39 | 47 | ItemScaling; card = 23 + 16 (over time without bonus) |
+| Baronett's Blades | 71 | 80 | card = 23 + 24 + 24 Burning; engine Burning 33 |
+| crafted Chakrams (Transmog) | 93 | 159 | card Burning 40 / Lightning 4, engine 102 / 1, plus Freezing 6 not on the card |
+| Lunala's Cap / Armor | 81 / 162 | 81 / 162 | armor slot 0 scaled |
+
+Req matched the four cards checked (levels 6, 6, 4, 7). "Direct with bonus + over time without
+bonus, skipping a type the item has no base row for" reproduces every card except the Transmog item,
+which follows no common rule. Decision with
+the tester: keep the engine values for Damage and document the difference; no code change.
