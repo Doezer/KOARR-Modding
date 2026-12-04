@@ -31,12 +31,12 @@ Press **F6** to hide/restore a quest and **F7** to switch to the hidden list.
 Search the inventory by name with **Ctrl+F**, sort with **Ctrl+S** (name, damage, armor,
 requirement, value) and switch categories with seven tabs or **Ctrl+1-7**, while keeping
 the game's own item list, cards and actions.
-**Version 0.7.4 preview — tabs, search, sorting and scrolling confirmed in-game.**
+**Version 1.0.0 — tabs, search, sorting and scrolling confirmed in-game.**
 With ItemScaling or Transmog, the Damage sort follows engine values and can differ from the card.
 
 ![Inventory Plus](inventory-plus/docs/images/inventory-plus-banner.png)
 
-- [Download ZIP](inventory-plus/dist/InventoryPlus-0.7.4-preview.zip) · [Checksum](inventory-plus/dist/InventoryPlus-0.7.4-preview.zip.sha256)
+- [Download ZIP](inventory-plus/dist/InventoryPlus-1.0.0.zip) · [Checksum](inventory-plus/dist/InventoryPlus-1.0.0.zip.sha256)
 - [Installation, controls and compatibility](inventory-plus/README.md)
 - [Nexus listing description](inventory-plus/docs/inventory-plus-nexus-description.txt) · [Metadata](inventory-plus/docs/inventory-plus-nexus-metadata.json)
 - [Specification](inventory-plus/docs/inventory/spec.md) · [Research](inventory-plus/docs/inventory/research.md) · [Development notes](inventory-plus/docs/inventory/spike.md)

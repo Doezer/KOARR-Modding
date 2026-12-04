@@ -1,4 +1,4 @@
-# Inventory Plus — search, sorting and category buttons, 0.7.4 preview
+# Inventory Plus — search, sorting and category buttons, 1.0.0
 
 ![Inventory Plus](docs/images/inventory-plus-banner.png)
 
@@ -47,8 +47,8 @@ Craft 44, Savage Sceptre 37). This is intended: no single rule reproduces the ca
 mods, and the engine value keeps the order consistent. Armor (81, 162) and Req (levels 6, 6, 4, 7)
 matched the cards in the same test.
 
-[Download 0.7.4 preview](https://raw.githubusercontent.com/Doezer/KOARR-Modding/main/inventory-plus/dist/InventoryPlus-0.7.4-preview.zip)
-· [SHA-256](https://raw.githubusercontent.com/Doezer/KOARR-Modding/main/inventory-plus/dist/InventoryPlus-0.7.4-preview.zip.sha256)
+[Download 1.0.0](https://raw.githubusercontent.com/Doezer/KOARR-Modding/main/inventory-plus/dist/InventoryPlus-1.0.0.zip)
+· [SHA-256](https://raw.githubusercontent.com/Doezer/KOARR-Modding/main/inventory-plus/dist/InventoryPlus-1.0.0.zip.sha256)
 
 ## Dependencies
 
@@ -108,7 +108,7 @@ opens; sort stays selected during the running session.
 
 The native dialog retains its initial text if confirmed completely empty. Use
 Escape after leaving the dialog to clear search. Keyboard shortcuts are required
-for the new controls in this preview; ordinary mouse/controller browsing remains
+for the new controls in this release; ordinary mouse/controller browsing remains
 native. Full controller-only search is not claimed. The new category buttons require mouse
 or Ctrl+1–7; controller-only category switching is not yet implemented.
 
@@ -139,7 +139,7 @@ The mod does not add automated item actions, capacity changes or save edits.
 
 ## What has been validated
 
-**0.7.4 (4 December 2026): every step of the [test session](docs/inventory/test-session.md)
+**0.7.4 (4 December 2026), released unchanged as 1.0.0: every step of the [test session](docs/inventory/test-session.md)
 passed** on the supported GOG build with ItemScaling, Transmog, HoverCards and InventoryLimits
 installed: the seven tabs (clicks and Ctrl+1-7), the Sort/Find buttons, search and clearing,
 Back and ledger navigation, wheel scrolling, and the Damage, Armor, Req and Value sorts. Armor
@@ -149,11 +149,11 @@ Transmog items as described above.
 Offline checks cover native-handle routing after filtering/sorting, duplicate names, stacks,
 collapsed groups and header counts, empty results, removed items, metadata failures,
 Unicode-aware model behavior, modal guards, bounded input waits and the stat readers (emulated
-at several image bases). This preview is not a claim that every item action, locale,
+at several image bases). This release is not a claim that every item action, locale,
 resolution or other UI mod has been tested in-game. Report problems with the full framework
 log; the `[InventoryPlus]` and `Stats:` lines (Ctrl+D) are the useful ones.
 
-Earlier previews remain available for rollback from the repository history (for example the
+Earlier previews (up to 0.7.4) remain available for rollback from the repository history (for example the
 [0.5.1 preview](https://raw.githubusercontent.com/Doezer/KOARR-Modding/c241c00/inventory-plus/dist/InventoryPlus-0.5.1-preview.zip)).
 
 ## Removal and development

@@ -59,7 +59,7 @@ Tested together with ItemScaling, Transmog, HoverCards and InventoryLimits. Comp
 
 [b]Status[/b]
 
-This is a preview. Tabs, search, sorting, scrolling and the Sort/Find buttons have been confirmed in-game on the supported GOG build. Every item action, language, resolution and mod combination has not been tested. If something goes wrong, include the [InventoryPlus] lines from your framework log when reporting it.
+Tabs, search, sorting, scrolling and the Sort/Find buttons have been confirmed in-game on the supported GOG build. Every item action, language, resolution and mod combination has not been tested. If something goes wrong, include the [InventoryPlus] lines from your framework log when reporting it.
 
 [b]Uninstall[/b]
 

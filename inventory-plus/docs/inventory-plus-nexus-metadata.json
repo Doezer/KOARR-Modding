@@ -1,6 +1,6 @@
 {
   "name": "Inventory Plus - Search, Sort and Category Tabs",
-  "version": "0.7.4",
+  "version": "1.0.0",
   "summary": "Search your inventory by name, sort gear by damage, armor, requirement or value, and switch categories with seven tabs or Ctrl+1-7. Keeps the game's own item cards and actions. With ItemScaling or Transmog, the Damage sort follows engine values and can differ from the card.",
   "suggested_category": "User Interface",
   "suggested_tags": [
@@ -20,9 +20,9 @@
     }
   ],
   "main_file": {
-    "name": "Inventory Plus 0.7.4 preview",
-    "version": "0.7.4",
-    "source": "dist/InventoryPlus-0.7.4-preview.zip",
+    "name": "Inventory Plus 1.0.0",
+    "version": "1.0.0",
+    "source": "dist/InventoryPlus-1.0.0.zip",
     "description": "Search, sort and category tabs for the inventory. Requires the supported GOG build with Fatesworn and Mod Framework v1.4. Extract the complete ZIP beside koa.exe."
   },
   "description_file": "docs/inventory-plus-nexus-description.txt",
@@ -30,5 +30,5 @@
   "banner_origin": "In-game screenshot of the mod with title text",
   "code_license": "MIT",
   "source_url": "https://github.com/Doezer/KOARR-Modding",
-  "suggested_changelog": "0.7.4 preview: category tabs with clickable Sort/Find buttons, name search, name/damage/armor/requirement/value sorts, scroll fixes, media keys no longer block input. Damage sort documented as engine-based under ItemScaling/Transmog."
+  "suggested_changelog": "1.0.0: first stable release (identical to the 0.7.4 preview confirmed in-game). Category tabs with clickable Sort/Find buttons, name search, name/damage/armor/requirement/value sorts. With ItemScaling or Transmog the Damage sort follows engine values and can differ from the card."
 }
