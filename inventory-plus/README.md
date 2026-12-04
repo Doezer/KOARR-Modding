@@ -153,8 +153,9 @@ at several image bases). This release is not a claim that every item action, loc
 resolution or other UI mod has been tested in-game. Report problems with the full framework
 log; the `[InventoryPlus]` and `Stats:` lines (Ctrl+D) are the useful ones.
 
-Earlier previews (up to 0.7.4) remain available for rollback from the repository history (for example the
-[0.5.1 preview](https://raw.githubusercontent.com/Doezer/KOARR-Modding/c241c00/inventory-plus/dist/InventoryPlus-0.5.1-preview.zip)).
+Earlier previews (0.2.1 to 0.7.4) were removed from `dist/` after 1.0.0 and remain available from the
+repository history, for example the
+[0.7.4 preview](https://raw.githubusercontent.com/Doezer/KOARR-Modding/d4c9d49/inventory-plus/dist/InventoryPlus-0.7.4-preview.zip).
 
 ## Removal and development
 
