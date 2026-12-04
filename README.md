@@ -28,15 +28,17 @@ Press **F6** to hide/restore a quest and **F7** to switch to the hidden list.
 
 ## Inventory Plus
 
-Find items by displayed name with **Ctrl+F** and cycle native/name ordering with
-**Ctrl+S**. **Version 0.5.0 navigation preview** replaces the inventory category menu with
-seven buttons, including separate Primary/Secondary weapon contexts, while
-keeping native items, details and actions. Search and name sorting work in-game;
-the new entry/Back flow and slot selection await an in-game check.
-Damage/stat sorting remains planned.
+Search the inventory by name with **Ctrl+F**, sort with **Ctrl+S** (name, damage, armor,
+requirement, value) and switch categories with seven tabs or **Ctrl+1-7**, while keeping
+the game's own item list, cards and actions.
+**Version 0.7.4 preview — tabs, search, sorting and scrolling confirmed in-game.**
+With ItemScaling or Transmog, the Damage sort follows engine values and can differ from the card.
 
-- [Download ZIP](inventory-plus/dist/InventoryPlus-0.5.0-preview.zip) · [Checksum](inventory-plus/dist/InventoryPlus-0.5.0-preview.zip.sha256)
-- [Installation and focused test](inventory-plus/README.md)
+![Inventory Plus](inventory-plus/docs/images/inventory-plus-banner.png)
+
+- [Download ZIP](inventory-plus/dist/InventoryPlus-0.7.4-preview.zip) · [Checksum](inventory-plus/dist/InventoryPlus-0.7.4-preview.zip.sha256)
+- [Installation, controls and compatibility](inventory-plus/README.md)
+- [Nexus listing description](inventory-plus/docs/inventory-plus-nexus-description.txt) · [Metadata](inventory-plus/docs/inventory-plus-nexus-metadata.json)
 - [Specification](inventory-plus/docs/inventory/spec.md) · [Research](inventory-plus/docs/inventory/research.md) · [Development notes](inventory-plus/docs/inventory/spike.md)
 
 ## Requirements and installation
