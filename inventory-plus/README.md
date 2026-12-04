@@ -49,6 +49,15 @@ by the game's item cost, which sets the merchant sell price; the inventory does 
 display it, so it is a sell-price order rather than a number you can check. **Ctrl+D**
 logs the underlying numbers for the selected item to the framework log. An All view remains planned.
 
+**With ItemScaling or Transmog, Damage can differ from the card.** The sort uses the engine's
+damage values, which those mods change, while the card keeps some of the item's original rows.
+Tested on 4 December 2026 (0.7.4): Longbow of Starvation card 39, sort 49 and Sceptre of Voracity
+card 39, sort 47 (ItemScaling); a transmogrified crafted Chakrams card 93, sort 159 (Burning 40 on
+the card, 102 in the engine). Unmodified weapons matched exactly (Chakrams of Craft 48, Staff of
+Craft 44, Savage Sceptre 37). This is intended: no single rule reproduces the card under those
+mods, and the engine value keeps the order consistent. Armor (81, 162) and Req (levels 6, 6, 4, 7)
+matched the cards in the same test.
+
 [Download 0.7.4 preview](https://raw.githubusercontent.com/Doezer/KOARR-Modding/main/inventory-plus/dist/InventoryPlus-0.7.4-preview.zip)
 · [SHA-256](https://raw.githubusercontent.com/Doezer/KOARR-Modding/main/inventory-plus/dist/InventoryPlus-0.7.4-preview.zip.sha256)
 
@@ -56,8 +65,8 @@ logs the underlying numbers for the selected item to the framework log. An All v
 
 Only the Mod Framework (and the native helper shipped in this ZIP). The sorts read the game's own
 `ACTOR` and `character_data` functions, the same ones the item cards use, so no other mod is
-required: ItemScaling, Transmog and the rest are optional, and when one changes item stats the
-sort follows the numbers the card then shows. A test fails if the adapter ever reads a global
+required: ItemScaling, Transmog and the rest are optional. When one changes item stats, the
+Damage sort follows the engine's values, which can differ from the card (see above). A test fails if the adapter ever reads a global
 outside the game's own modules.
 
 ## Installation

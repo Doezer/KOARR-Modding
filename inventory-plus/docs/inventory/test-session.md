@@ -1,6 +1,10 @@
 # Inventory Plus 0.7.4: one test session
 
-Everything below is unconfirmed in-game. Run it once, in order, and send the
+**Result (4 December 2026): every step passed.** No `input not idle` or escaped-click lines; tabs,
+Sort/Find, search and wheel scrolling worked. Armor and Req matched the cards; Damage matched
+unmodified weapons and differs on ItemScaling/Transmog items by design (see the README).
+
+Run it once, in order, and send the
 full framework log plus the numbers marked **[card]**.
 
 ## Install (2 minutes)
