@@ -16,7 +16,7 @@
     },
     {
       "name": "GOG Re-Reckoning with Fatesworn",
-      "note": "Supported GOG executable only; other builds disabled."
+      "note": "Tested on the GOG executable; Steam and Epic untested. A different executable disables the mod."
     }
   ],
   "main_file": {

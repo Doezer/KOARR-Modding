@@ -62,8 +62,8 @@ outside the game's own modules.
 
 Requires GOG Re-Reckoning with Fatesworn and Mod Framework v1.4, matching the build
 used for Quest Hider and the inventory exports. The native helper checks PE
-identity, Lua API fingerprints and the framework registration hook. Other builds
-are disabled. Quest Hider and All Quest Markers are optional and unchanged.
+identity, Lua API fingerprints and the framework registration hook. Steam and Epic
+are untested: an identical executable works, a different one leaves the inventory vanilla. Quest Hider and All Quest Markers are optional and unchanged.
 
 Close the game and extract the complete ZIP beside `koa.exe`, merging `mods`.
 When upgrading, replace the complete ZIP, including the DLL, JSON and the new

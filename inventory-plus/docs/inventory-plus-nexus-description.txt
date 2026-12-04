@@ -17,7 +17,7 @@ Inventory Plus adds search, sorting and direct category tabs to the inventory, w
 
 Windows PC, GOG Kingdoms of Amalur: Re-Reckoning with Fatesworn, and [url=https://www.nexusmods.com/kingdomsofamalurrereckoning/mods/9]Mod Framework v1.4 by DevCortez[/url]. Install the framework separately using its author's instructions.
 
-This version supports the tested GOG executable only. Steam, Epic and other builds are not supported; the native helper disables itself on an unsupported build.
+Tested on the GOG executable. Steam and Epic are untested: the mod checks the game executable itself, so it works if yours is identical to the tested one, and otherwise the native helper disables itself and the inventory stays vanilla.
 
 No other mod is required.
 
