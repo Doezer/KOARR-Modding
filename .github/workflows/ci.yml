@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ZIG_CACHE: ${{ github.workspace }}/.zig-cache
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Lua 5.1 and emulator dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y lua5.1
+          python -m pip install pefile unicorn
+
+      # The build scripts download the checksum-pinned Zig 0.13.0 archive when absent.
+      - name: Cache Zig toolchain
+        uses: actions/cache@v4
+        with:
+          path: ${{ env.ZIG_CACHE }}
+          key: zig-${{ hashFiles('common/tools/zig_toolchain.py') }}
+
+      - name: Check version consistency
+        run: python common/tools/check_versions.py
+
+      - name: Build native helpers
+        run: |
+          python quest-hider/tools/build_quest_hider.py --cache "$ZIG_CACHE"
+          python inventory-plus/tools/build_inventory_plus.py --cache "$ZIG_CACHE"
+          python inventory-plus/tools/build_stats_probe.py --zig "$ZIG_CACHE/zig-linux-x86_64-0.13.0/zig"
+
+      - name: Offline tests
+        run: python common/tools/test_all.py
+
+      - name: Quest Hider renderer hook emulation
+        working-directory: quest-hider
+        run: python tests/quest_hider_hook.py
